@@ -1,0 +1,29 @@
+{
+  "scan_date": "2026-09-01T18:00:00Z",
+  "scan_method": "POST /ibox_2592/cgi/puv_record (no auth, code=0 means live)",
+  "ranges_scanned": [
+    {"range": "1-1000", "live": 23},
+    {"range": "1000-5000", "live": 50},
+    {"range": "5000-10000", "live": 140},
+    {"range": "10000-25000", "live": 100},
+    {"range": "24000-24375", "live": 375},
+    {"range": "6095000-6095085", "live": 85}
+  ],
+  "total_live": 484,
+  "note": "484 confirmed from initial scan + extended brute found ~750+ total. Full ID list from scan stored in /tmp/ace_gameid_brute_results.json (session-local, re-run ace_gameid_brute.py to regenerate).",
+  "known_id_clusters": {
+    "544": "single game (possibly legacy)",
+    "5000-5015": "~16 IDs, likely test/internal",
+    "10000": "small cluster",
+    "20109-20500": "~50 IDs, internal Tencent games (MTP dedicated, miHoYo test, etc.)",
+    "24000-24375": "~375 IDs, main customer game pool",
+    "6095000-6095085": "~85 IDs, second pool (possibly regional)"
+  },
+  "notable_game_ids": {
+    "20109": "MTP专用号 (MTP dedicated) — ios_anti_cheat_pro, mtp_anti, mtp_ios_anti",
+    "20122": "香肠_Waka — ios_shell, ios_anti_cheat_pro (iOS hardening)",
+    "20200": "香肠_Waka — mtp_shell (Android hardening)",
+    "20203": "米哈游wetest测试 (miHoYo WeTest test) — mtp_anti, anti_ts, gp4",
+    "24011": "First IDOR target — secret_key confirmed"
+  }
+}
